@@ -1,0 +1,200 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --daraz-orange--: #f85606;
+    --text-color--: #333;
+    --bg-color--: #fff;
+    --border-color--: #ccc;
+}
+.daraz-navbar {
+    background-color: var(--bg-color);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+}
+
+.navbar-content {
+    max-width: 1200px; 
+    margin: 0 auto;
+    display: flex;
+    align-items: center; 
+    justify-content: space-between; 
+    padding: 0 15px;
+
+}
+.logo {
+    height: 40px; 
+    margin-right: 40px;
+}
+.search-form {
+    flex-grow: 1;
+    max-width: 800px;
+    display: flex;
+    border: 2px solid var(--daraz-orange); 
+    border-radius: 6px;
+    overflow: hidden; 
+    margin-left: 200px;
+    justify-content: center;
+}
+
+.search-input {
+    flex-grow:1 ;
+    padding: 10px 15px;
+    border: none;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-button {
+    background-color: var(--daraz-orange);
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.2s;
+}
+
+.search-button:hover {
+    background-color: #e54c00;
+}
+.nav-icons {
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+}
+
+.nav-icon-link {
+    text-decoration: none;
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 15px;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.nav-icon-link:hover {
+    color: var(--daraz-orange);
+}
+
+.nav-icon-link i {
+    font-size: 20px;
+    margin-bottom: 3px;
+}
+
+/* --- 4. Sidebar/App Icon --- */
+.app-promo-img {
+    height: 40px; /* Small image for the app promo icon/link */
+    margin-left: 20px;
+}
+
+/* Optional: Adding a small top bar for the site header links */
+.top-bar {
+    background-color: #eee;
+    font-size: 12px;
+    padding: 5px 0;
+    text-align: right;
+}
+
+.top-bar-links a {
+    color: var(--text-color);
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+.icon button{
+    background-color: var(--bg-color);
+    border: none;
+    width: 40px;
+    height: 40px;    
+}
+.ol{
+    display: flex;
+    color: white;
+    text-align: center;
+    justify-content: space-around;
+}
+.ol p{
+    margin: 0px;
+    padding: 0px;
+}
+.card{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.box{
+    max-width: 200px;
+    padding: 10px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+.seller{
+    justify-content: center;
+    margin-left: 50px;
+    margin-top: 20px;
+}
+/* footer start */
+
+.container{
+    display: flex;
+    margin-top: 60px;
+}
+.footer {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  flex-wrap: w;
+  justify-content: space-between;
+}
+
+.col {
+  width: 22%;
+  min-width: 200px;
+  margin-bottom: 20px;
+}
+
+.col h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.col ul {
+  list-style: none;
+  padding: 0;
+  line-height: 28px;
+  color: #444;
+}
+
+.app-img {
+  width: 140px;
+  margin-bottom: 8px;
+}
+
+.bottom-bar {
+  text-align: center;
+  padding: 15px 0;
+  background: #e6e6e6;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Responsive for Mobile */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .col {
+    width: 100%;
+  }
+}
+/* footer end */
